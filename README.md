@@ -4,7 +4,7 @@
 > Quem já tem uma precisa migrá-la até março de 2027 para mantê-la.
 >
 > Estou preparando um novo guia com AWS Lambda própria, pensado para iniciantes.
-> Acompanhe na [issue #N](https://github.com/Bravodin/claude-skill-alexa/issues/2).
+> Acompanhe na [issue #2](https://github.com/Bravodin/claude-skill-alexa/issues/2).
 > Enquanto isso, o [fork em espanhol](https://github.com/bourbouze12/alexa-con-claude)
 > já traz esse passo a passo.
 
