@@ -1,3 +1,13 @@
+> [!WARNING]
+> **A instalação abaixo não funciona mais para skills novas.** Desde 08/12/2026,
+> a Amazon [não permite criar skills Alexa-hosted](https://developer.amazon.com/en-US/docs/alexa/hosted-skills/alexa-hosted-skills-create.html).
+> Quem já tem uma precisa migrá-la até março de 2027 para mantê-la.
+>
+> Estou preparando um novo guia com AWS Lambda própria, pensado para iniciantes.
+> Acompanhe na [issue #N](https://github.com/Bravodin/claude-skill-alexa/issues/N).
+> Enquanto isso, o [fork em espanhol](https://github.com/bourbouze12/alexa-con-claude)
+> já traz esse passo a passo.
+
 # Assistente Chat — Alexa + Claude
 
 Skill Alexa (pt-BR) que envia o que você fala para o [Claude](https://www.anthropic.com/claude) e lê a resposta em voz alta.
@@ -205,3 +215,35 @@ Modelos maiores também demoram mais e podem estourar o limite de ~8s da Alexa.
   - somar os tokens de cada resposta e guardar o total no S3;
   - novo intent que fala os tokens usados e o custo estimado;
   - conta só o uso da skill. O saldo de créditos não tem API e só aparece no Claude Console.
+
+# Migrar para AWS Lambda própria e criar instalação para iniciantes
+
+## Contexto
+Desde 08/12/2026 não dá mais para criar skills Alexa-hosted, então o
+passo 1 do README não funciona para novos usuários. Skills existentes
+devem ser migradas até março de 2027.
+
+Fonte: https://developer.amazon.com/en-US/docs/alexa/hosted-skills/alexa-hosted-skills-create.html
+
+## 1. Migrar a minha skill (antes de março/2027)
+- [ ] Baixar um backup pela aba Code
+- [ ] Criar a função Lambda na minha conta AWS
+- [ ] Pôr a chave em `ANTHROPIC_API_KEY` (o código já aceita)
+- [ ] Adicionar o gatilho da Alexa com verificação do Skill ID
+- [ ] Trocar o endpoint em Build > Endpoint pelo ARN da Lambda
+- [ ] Testar no console e no Echo
+
+## 2. Instalação para iniciantes
+- [ ] Trocar "Alexa-hosted" por "Provision your own" no README
+- [ ] Passo a passo sem exigir programação: Anthropic, AWS, skill, Lambda, teste
+- [ ] Alerta de gasto zero na AWS e limite de gasto na Anthropic
+- [ ] Release com zip pronto, com as bibliotecas e SEM a chave
+- [ ] Atualizar "Problemas comuns", "A chave fica exposta?" e a arquitetura
+
+## 3. Extras
+- [ ] Corrigir o agradecimento: o fork tem espanhol (EUA, México e
+      Espanha), não inglês
+- [ ] Avaliar modo de pergunta livre, limite de tempo e testes do fork
+
+Inspirado em https://github.com/bourbouze12/alexa-con-claude, com crédito
+a @bourbouze12.
