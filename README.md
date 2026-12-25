@@ -9,6 +9,19 @@ Alexa, pergunte ao assistente chat (abre a skill e espera a pergunta)
 
 Cada pergunta é respondida e a skill fecha em seguida, como os comandos nativos da Alexa ("ligar a TV", "tocar no Spotify").
 
+## Adaptações da comunidade
+
+Este projeto já recebeu sua primeira adaptação da comunidade! 🎉
+
+Um agradecimento especial a [@bourbouze12](https://github.com/bourbouze12), do Chile, por criar um fork com versões em inglês e espanhol e uma experiência de instalação mais simples para quem não é desenvolvedor — incluindo releases prontas para baixar.
+
+A adaptação é mantida no repositório independente abaixo. O projeto original continua aqui, em português:
+
+- 🌎 [Community fork — Alexa con Claude](https://github.com/bourbouze12/alexa-con-claude)
+- 🇧🇷 [Projeto original — Assistente Chat](https://github.com/Bravodin/claude-skill-alexa)
+
+É muito legal ver uma ideia ganhar novos caminhos e chegar a mais pessoas. Obrigado pela iniciativa e por dar crédito ao projeto original!
+
 ## Arquitetura
 
 ![Arquitetura da skill Assistente Chat](screenshot/arquitetura.png)
