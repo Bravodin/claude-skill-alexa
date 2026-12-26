@@ -208,7 +208,6 @@ Modelos maiores também demoram mais e podem estourar o limite de ~8s da Alexa.
 ## Melhorias futuras (TODO)
 
 - **Migrar para AWS Lambda própria e trocar o guia de instalação.** Passos em [Migrar para AWS Lambda própria](#migrar-para-aws-lambda-própria-e-criar-instalação-para-iniciantes).
-- **Adicionar uma licença** (arquivo `LICENSE`), para deixar claro como o projeto pode ser usado e adaptado.
 - **Enviar por email o resumo da conversa** ("me manda por email o resumo"). Detalhes no `# TODO` em `lambda/lambda_function.py`:
   - ferramenta `enviar_email` para o Claude;
   - envio pelo Gmail com senha de app;
